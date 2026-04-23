@@ -1,0 +1,38 @@
+# ── LLM SDK officiel ─────────────────────────────────────────────────────────
+anthropic>=0.40.0                # SDK officiel Anthropic / Claude
+
+# ── Agent orchestration ──────────────────────────────────────────────────────
+crewai>=0.80.0
+langgraph>=0.2.50
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-anthropic>=0.3.0       # wrapper LangChain → anthropic SDK
+openai>=1.54.0                   # dépendance interne de crewai (non utilisé dans notre code)
+
+# ── FastAPI backend ───────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+
+# ── Base de données ───────────────────────────────────────────────────────────
+sqlalchemy>=2.0.35
+alembic>=1.13.3
+aiosqlite>=0.20.0
+
+# ── Planification ────────────────────────────────────────────────────────────
+apscheduler>=3.10.4
+
+# ── MCP & HTTP ───────────────────────────────────────────────────────────────
+mcp>=1.0.0
+httpx>=0.27.0
+
+# ── Utilitaires ──────────────────────────────────────────────────────────────
+psutil>=6.0.0
+python-dotenv>=1.0.1
+tenacity>=9.0.0
+rich>=13.9.0
+
+# ── Tests ────────────────────────────────────────────────────────────────────
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
